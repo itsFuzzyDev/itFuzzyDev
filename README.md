@@ -1,34 +1,38 @@
-# Hi, I'm Fuzzy 👋  
+# fuzzy
 
-I develop stuff 🙂
-<!--
-💻 Passionate about building useful projects.  
-🚀 Currently exploring AI.  
-🎯 Interested in creating tools, apps, and systems that make life easier.  
--->
+i build stuff in some languages  
+
+
+currently focused on:
+- ai stuff
+
 ---
 
-### 🔧 Tech Stack
-**Languages:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-%28kind%20of%29-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+## stack
 
+### main language
+![Python](https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**OS (Dual boot)**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)  
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)  
+### stuff i work with
+![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/react-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/fastapi-009688?style=flat-square&logo=fastapi&logoColor=white)
 
+### systems
+![Linux](https://img.shields.io/badge/linux-FCC624?style=flat-square&logo=linux&logoColor=black)  
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
-
-<!-- Stats look horrible right now :sob:. I'll bring it back at some point
 ---
 
-### 📊 GitHub Stats
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsFuzzyDev&show_icons=true&theme=tokyonight)
- -->
+## stats
+
+most stuff private currently, so useless to add here
+
 ---
 
-### 🌐 Connect
-[![GitHub](https://img.shields.io/badge/GitHub-itsFuzzyDev-181717?style=for-the-badge&logo=github)](https://github.com/itsFuzzyDev)  
-[![Email](https://img.shields.io/badge/Email-fuzzy@epolly.com-blue?style=for-the-badge&logo=gmail)](mailto:fuzzy@epolly.com)
+## contact
+
+[![GitHub](https://img.shields.io/badge/github-itsFuzzyDev-181717?style=flat-square&logo=github)](https://github.com/itsFuzzyDev)
+[![Email](https://img.shields.io/badge/email-fuzzy@epolly.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:fuzzy@epolly.com)
